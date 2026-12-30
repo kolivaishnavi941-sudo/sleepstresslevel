@@ -10,7 +10,6 @@ from pydantic import BaseModel, Field
 # Load trained model
 BASE_DIR = Path(__file__).resolve().parent
 model = joblib.load(BASE_DIR / "model.joblib")
-
 # Create FastAPI application
 app = FastAPI(
     title="Sleep Quality Prediction API",
