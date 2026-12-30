@@ -19,7 +19,7 @@ app = FastAPI(
 
 # CORS configuration
 frontend_origin = os.getenv(
-    "FRONTEND_ORIGIN",
+    "API_URL",
     "http://localhost:8080"
 )
 
